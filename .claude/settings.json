@@ -1,0 +1,7 @@
+{
+  "skillOverrides": {
+    "webmcp": "on",
+    "split-200": "on",
+    "project-skill-trim": "off"
+  }
+}
